@@ -11,9 +11,6 @@
 - 🏎️ Formula 1 and motorsport enthusiast
 - 📊 Love finding stories hidden in data
 - ⚙️ Exploring telemetry, performance and engineering
-- 🌱 Learning something new every day
-### 🛠️ My toolkit
-`Python` `C++` `SQL` `Power BI` `MATLAB`
 *Learn. Build. Analyse. Repeat.* 
 📍 Germany 🇩🇪
 
